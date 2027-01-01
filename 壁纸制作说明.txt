@@ -1,0 +1,12 @@
+Mini OS 默认背景「暮色湖畔」
+
+采用内置图像生成工具 image_gen 制作。原始文件为本目录的 lake.png，尺寸以实际生成结果为准。构建时将原图直接嵌入 MiniOS.exe，显示时按桌面比例居中铺满。
+
+完整生成提示词
+
+Use case: stylized-concept.
+Asset type: a premium original operating-system desktop wallpaper, just the full bleed artwork, wide landscape 16:9, 2560 by 1440.
+Primary request: An exquisitely calm blue hour in a remote alpine lake valley. A tiny warmly lit, sharp A-frame wood cabin on a rocky evergreen peninsula at the lower right third, surrounded by several elegant tall sculptural pines. A mirror-still lake with long horizontal ripples occupies the lower third. The amber windows reflect in streaks in the water. Farther back, many receding mountain ridges in atmospheric perspective, snow on a few craggy peaks catching the last coral blush of alpenglow. A luminous soft peach and pink band on the far horizon over the lake, transitioning smoothly into a spacious clear cornflower-blue to deep indigo evening sky. A delicate, very small sliver of white crescent moon high at the right, just a handful of barely visible stars.
+Style: sophisticated hand-painted digital landscape illustration for a high-end desktop OS, cinematic matte painting with precise graphic silhouettes, subtle soft gouache texture and smooth nuanced gradients, restrained detail, elegant and immersive. Bold rich blue and indigo shadows merging into soft periwinkle and salmon highlights. Crystal clear, beautiful layers, real sense of scale. No aggressive saturation.
+Composition: widescreen panoramic vista, the eye follows the water toward the glowing distance at the middle. Keep the upper middle especially simple, dark blue and nearly empty for a desktop clock to be added later, no objects there. Keep the left edge dark and simple. No sun, no planets, no people, no roads, no boats, no typography, no clock, no computer interface, no logos or watermarks, no frame.
+

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini OS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wall" class="wall lake"></div>
+<svg id="sprite" xmlns="http://www.w3.org/2000/svg" height="0" width="0" style="position:absolute"></svg>
+<header id="bar">
+  <button id="brand" title="开始菜单"><span id="mark"></span>Mini OS</button>
+  <i class="rule"></i><button id="active" title="显示桌面">桌面</button>
+  <div id="handle"></div>
+  <button id="net" title="网络状态"></button>
+  <button id="battery" hidden></button>
+  <button id="barTime" title="日历"></button>
+  <i class="rule"></i>
+  <div id="hostBtns"></div>
+</header>
+<main id="desk">
+  <div id="shortcuts"></div>
+  <button id="clock" title="打开日历">
+    <span id="bigTime"></span>
+    <span id="bigDate"></span>
+  </button>
+</main>
+<section id="space" aria-label="应用窗口"></section>
+<nav id="dock" aria-label="任务栏"></nav>
+<aside id="pop" class="panel" hidden></aside>
+<div id="toast" role="status" hidden></div>
+<div id="edges"></div>
+<script src="icons.js"></script>
+<script src="desktop.js"></script>
+<script src="apps.js"></script>
+<script src="browser.js"></script>
+</body>
+</html>

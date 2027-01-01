@@ -1,0 +1,6 @@
+bin/
+TestData/
+*.user
+*.log
+.vs/
+*.exe
